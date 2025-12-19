@@ -1,0 +1,26 @@
+:root {
+  --color-primary: #FFD1DC; /* Pastel Pink */
+  --color-secondary: #AEC6CF; /* Pastel Blue */
+  --color-accent: #FFB7B2; /* Warm Salmon */
+  --color-text: #6B5B95; /* Soft Purple/text */
+  --color-bg: #FFFDD0; /* Cream */
+  --font-main: 'Baloo 2', 'Quicksand', sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-main);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
